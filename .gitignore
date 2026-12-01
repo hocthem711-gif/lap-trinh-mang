@@ -11,4 +11,5 @@ env/
 .DS_Store
 Thumbs.db
 /downloads/
+/Code/Shared/test_500MiB.bin
 
