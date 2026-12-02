@@ -28,10 +28,12 @@ Code/
 ├── client_core.py   # Kết nối Server, tải file và lưu xuống máy
 ├── client_gui.py    # Tkinter GUI, bảng trạng thái, hàng đợi và worker
 ├── performance_test.py
+├── Shared/          # File mẫu Server chia sẻ
 └── tests/           # Kiểm thử tự động
-shared/              # File mẫu Server chia sẻ
-downloads/           # Thư mục mặc định để Client lưu file tải xuống
-Extra/               # CSV do benchmark tạo ra
+DOCX/                # Báo cáo Word
+PPTX/                # Slide PowerPoint
+Extra/               # CSV benchmark, bảng phân công, link video
+downloads/           # Thư mục Client lưu file tải xuống (tự tạo khi chạy)
 ```
 
 ## Yêu cầu và cách chạy
@@ -119,7 +121,7 @@ nghiệm thu giao diện trực quan. Máy Python cần có Tkinter.
   các file `.part` dở dang cần được dọn.
 - Kiểm tra `server.log` để xem log kết nối và lỗi phía Server.
 
-### File mẫu trong `shared/`
+### File mẫu trong `Code/Shared/`
 
 | File | Dùng để kiểm tra |
 |---|---|
