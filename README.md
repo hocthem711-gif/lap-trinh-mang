@@ -154,4 +154,4 @@ Không dùng số liệu mẫu hoặc số đo trên máy khác làm kết quả
 
 ## Video demo
 
-**Link video Public/Unlisted:** nhóm cập nhật link sau khi tải video lên.
+**Link video Public/Unlisted:[VIDEO DEMO UDM_11 — Ứng dụng GUI tải nhiều file qua TCP/IP](https://youtu.be/-rQyzGYu-0k?si=ZVYEN43uz2lCSW06)
